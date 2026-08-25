@@ -12,12 +12,11 @@
     "tabs": [
       {
         "tab": "Guides",
-        "groups": [
+        "pages": [
           {
             "group": "Get Started",
             "pages": [
               "index",
-              "quickstart",
               "development"
             ]
           },
@@ -31,7 +30,8 @@
               "essentials/navigation",
               "essentials/reusable-snippets"
             ]
-          }
+          },
+          "quickstart"
         ]
       },
       {
